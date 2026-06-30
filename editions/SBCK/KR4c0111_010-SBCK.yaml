@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4c0111/SBCK/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 浣花集
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-08-24 23:49:46.729569'
+  source:
+    repository: kanripo
+    path: KR4c0111/KR4c0111_010.txt
+hash: sha256:52427f7e96a7f0b784b2f248abfb5b11a9219f4e5f06237a9f8779134a786d92

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4c0111/WYG/v1/juan/11
+seq: 11
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4c0111_WYG_011-1a, image: WYG1084/WYG1084-0576c.png}
+body:
+  text: 浣花集補遺目録乞彩牋歌詠白牡丹長安清明咸陽懐古悼亡姬五首平陵老將春陌二首春愁嵗宴同左生作和同年韋學士華下途中見寄傷灼灼漢州秋霽晩景和人春暮書事寄崔秀才古離别邊上逢薛秀才話舊飲散呈主人使院黄葵花搖落奉和觀察郎中春暮憶花言懐見寄四韻之什奉和左司郎中春物暗度感而成章少年行令狐亭閨月閨怨上春詞𢷬練篇雜體聨錦長安春撫盈謌贈峨嵋山彈琴李處士江皋贈别
+  hash: sha256:ddbe6198047f3fa4baaa92cbc3ba3224f57ed95474b05736709a4d3b87d436c3
+metadata:
+  title: 浣花集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 23:49:46.729569'
+  juan_title: 補遺目録
+  source:
+    repository: kanripo
+    path: KR4c0111/KR4c0111_011.txt
+hash: sha256:30ca7b366ebcbc7721222fb167255ff0a70470b62050a96f33178e022a12a06f
