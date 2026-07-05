@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR4c0111_WYG_011-1a, image: WYG1084/WYG1084-0576c.png}
 body:
-  text: 浣花集補遺目録乞彩箋歌詠白牡丹長安清明咸陽懷古悼亡姬五首平陵老將春陌二首春愁嵗宴同左生作和同年韋學士華下途中見寄傷灼灼漢州秋霽晚景和人春暮書事寄崔秀才古離别邊上逢薛秀才話舊飲散呈主人使院黃葵花搖落奉和觀察郎中春暮憶花言懷見寄四韻之什奉和左司郎中春物暗度感而成章少年行令狐亭閨月閨怨上春詞搗練篇雜體聨錦長安春撫盈歌贈峨嵋山彈琴李處士江皋贈别
-  hash: sha256:9ad43fba06de81611bba8c47b9811ca82b000977825baebbbdf1c61eb0ab6edc
+  text: 浣花集補遺目録乞彩牋歌詠白牡丹長安清明咸陽懐古悼亡姬五首平陵老將春陌二首春愁嵗宴同左生作和同年韋學士華下途中見寄傷灼灼漢州秋霽晩景和人春暮書事寄崔秀才古離别邊上逢薛秀才話舊飲散呈主人使院黄葵花搖落奉和觀察郎中春暮憶花言懐見寄四韻之什奉和左司郎中春物暗度感而成章少年行令狐亭閨月閨怨上春詞𢷬練篇雜體聨錦長安春撫盈謌贈峨嵋山彈琴李處士江皋贈别
+  hash: sha256:ddbe6198047f3fa4baaa92cbc3ba3224f57ed95474b05736709a4d3b87d436c3
 metadata:
   title: 浣花集
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR4c0111/KR4c0111_011.txt
-hash: sha256:1f14db0f8c27b6813920d9af38bd36a310221ea0a201d5b68fbc3c400e5256bb
+hash: sha256:706fe2e80c2af19254765ac26ee4eaf515bae6ceee1a7dcaf0823cba7bf3983d
