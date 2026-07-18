@@ -29,6 +29,7 @@ markers:
   - {type: indent, offset: 17, content: 　　　, id: KR4c0111_krp_003-bkkind6}
   - {type: punctuation, offset: 20, content: (, id: KR4c0111_krp_003-bkkpn1}
   - {type: variant, offset: 20, length: 1, content: 時, SBCK: 峕}
+  - {type: voice, offset: 20, length: 16, name: note, id: n1}
   - {type: variant, offset: 26, length: 1, content: 宼, SBCK: 寇}
   - {type: substitution, offset: 26, original: 宼, replacement: 寇, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19918}}
   - {type: punctuation, offset: 28, content: /, id: KR4c0111_krp_003-bkkpn2}
@@ -676,6 +677,7 @@ markers:
   - {type: variant, offset: 1418, length: 1, content: 溪, SBCK: 谿}
   - {type: variant, offset: 1428, length: 3, content: 詩一作, SBCK: ''}
   - {type: punctuation, offset: 1429, content: (, id: KR4c0111_krp_003-bkkpn4}
+  - {type: voice, offset: 1429, length: 3, name: note, id: n2}
   - {type: punctuation, offset: 1431, content: /, id: KR4c0111_krp_003-bkkpn5}
   - {type: punctuation, offset: 1432, content: ), id: KR4c0111_krp_003-bkkpn6}
   - {type: 'kr:newline', offset: 1432, content: '
@@ -1010,4 +1012,4 @@ markers:
   - {type: variant, offset: 1965, length: 0, content: '', SBCK: 浣花集卷第四杜陵韋莊}
   - {type: page-break, offset: 1965, content: '', id: KR4c0111_SBCK_004-1a}
   back: []
-hash: sha256:ab619aded337c6981a2a81510bc1a2dff2714a3fd5e4382983b14835d72dc10d
+hash: sha256:ee40f0916b3eb9208b34ebeecfa666b84dd861b16e313aae02fb9b60c4846b79

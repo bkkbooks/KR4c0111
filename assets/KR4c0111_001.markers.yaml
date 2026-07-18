@@ -919,6 +919,7 @@ markers:
   - {type: indent, offset: 1812, content: 　　　, id: KR4c0111_krp_001-bkkind40}
   - {type: variant, offset: 1813, length: 1, content: 塘, SBCK: 溏}
   - {type: punctuation, offset: 1817, content: (, id: KR4c0111_krp_001-bkkpn1}
+  - {type: voice, offset: 1817, length: 18, name: note, id: n1}
   - {type: punctuation, offset: 1826, content: /, id: KR4c0111_krp_001-bkkpn2}
   - {type: variant, offset: 1830, length: 1, content: 派, WYG: 􅉽}
   - {type: punctuation, offset: 1835, content: ), id: KR4c0111_krp_001-bkkpn3}
@@ -1548,4 +1549,4 @@ markers:
   - {type: variant, offset: 3219, length: 0, content: '', SBCK: 浣花集卷第二杜陵韋莊}
   - {type: page-break, offset: 3219, content: '', id: KR4c0111_SBCK_002-1a}
   back: []
-hash: sha256:60a95a836ed4a286014708193ef3742284ae6725cb40423e3c181cac31f69bc6
+hash: sha256:a2a7ecb143c1151c7dde2dd6d17fdeff2d3122cbdee0ec9845dffb5a1635334a

@@ -29,6 +29,7 @@ markers:
   - {type: indent, offset: 17, content: 　　　, id: KR4c0111_krp_005-bkkind6}
   - {type: punctuation, offset: 25, content: (, id: KR4c0111_krp_005-bkkpn1}
   - {type: variant, offset: 25, length: 1, content: 時, SBCK: 峕}
+  - {type: voice, offset: 25, length: 7, name: note, id: n1}
   - {type: punctuation, offset: 29, content: /, id: KR4c0111_krp_005-bkkpn2}
   - {type: punctuation, offset: 32, content: ), id: KR4c0111_krp_005-bkkpn3}
   - {type: 'kr:newline', offset: 32, content: '
@@ -1131,4 +1132,4 @@ markers:
   - {type: variant, offset: 2323, length: 0, content: '', SBCK: 浣花集卷第六杜陵韋莊}
   - {type: page-break, offset: 2323, content: '', id: KR4c0111_SBCK_006-1a}
   back: []
-hash: sha256:2047aa784f0a4adac06c103dfdf8bb4be79248bd31310be0a1fac5c53ce04bf6
+hash: sha256:a93b54f092e1dc72582b9c1d95dc2f550328273a4e91a20fd7758f86c6de0299

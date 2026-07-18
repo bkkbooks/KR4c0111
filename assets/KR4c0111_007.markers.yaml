@@ -208,6 +208,7 @@ markers:
   - {type: line-break, offset: 433, content: '', id: KR4c0111_WYG_007-2b06}
   - {type: variant, offset: 435, length: 1, content: 維, SBCK: 惟}
   - {type: punctuation, offset: 437, content: (, id: KR4c0111_krp_007-bkkpn1}
+  - {type: voice, offset: 437, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 439, content: /, id: KR4c0111_krp_007-bkkpn2}
   - {type: variant, offset: 440, length: 1, content: 揚, SBCK: 陽}
   - {type: punctuation, offset: 441, content: ), id: KR4c0111_krp_007-bkkpn3}
@@ -528,6 +529,7 @@ markers:
   - {type: substitution, offset: 1150, original: 盃, replacement: 杯, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16657}}
   - {type: variant, offset: 1153, length: 3, content: 醉一作, SBCK: ''}
   - {type: punctuation, offset: 1154, content: (, id: KR4c0111_krp_007-bkkpn4}
+  - {type: voice, offset: 1154, length: 3, name: note, id: n2}
   - {type: punctuation, offset: 1156, content: /, id: KR4c0111_krp_007-bkkpn5}
   - {type: punctuation, offset: 1157, content: ), id: KR4c0111_krp_007-bkkpn6}
   - {type: variant, offset: 1160, length: 1, content: 園, SBCK: 鄕}
@@ -772,4 +774,4 @@ markers:
   - {type: variant, offset: 1582, length: 0, content: '', SBCK: 浣花集卷第八杜陵韋莊}
   - {type: page-break, offset: 1582, content: '', id: KR4c0111_SBCK_008-1a}
   back: []
-hash: sha256:e1a2d5e7c168fc513d37323fd57157c52fb669243bd0eec1fef71ddfbd966242
+hash: sha256:972f3177c23dcfc3abd60bcd219fb6bda180138ad935f35c71024c72383e76a6
